@@ -168,3 +168,118 @@ a {
     color: var(--text-secondary);
     font-size: 0.9rem;
 }
+
+
+
+/* =====================================================
+   4. DASHBOARD HEADER ACTIONS
+===================================================== */
+
+.admin-dashboard-actions {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+
+/* Theme toggle */
+
+.theme-toggle {
+    display: grid;
+    place-items: center;
+
+    width: 2.5rem;
+    height: 2.5rem;
+
+    padding: 0;
+
+    color: var(--text-primary);
+    background: transparent;
+
+    border: 1px solid var(--border);
+    border-radius: 50%;
+
+    transition:
+        color 0.3s var(--admin-transition),
+        border-color 0.3s var(--admin-transition),
+        background 0.3s var(--admin-transition);
+}
+
+
+.theme-toggle:hover {
+    color: var(--accent-gold);
+    border-color: var(--border-strong);
+}
+
+
+.theme-icon {
+    display: grid;
+    place-items: center;
+}
+
+
+.theme-icon svg {
+    width: 1rem;
+    height: 1rem;
+
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.5;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+
+[data-theme="light"] .moon-icon,
+:root:not([data-theme="dark"]) .moon-icon {
+    display: block;
+}
+
+
+[data-theme="light"] .sun-icon,
+:root:not([data-theme="dark"]) .sun-icon {
+    display: none;
+}
+
+
+[data-theme="dark"] .moon-icon {
+    display: none;
+}
+
+
+[data-theme="dark"] .sun-icon {
+    display: block;
+}
+
+
+/* Sign-out button */
+
+.admin-submit {
+    min-height: 2.5rem;
+
+    padding: 0.65rem 1.25rem;
+
+    color: var(--text-primary);
+    background: transparent;
+
+    border: 1px solid var(--border-strong);
+
+    font-size: 0.7rem;
+    font-weight: 400;
+
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+
+    transition:
+        color 0.3s var(--admin-transition),
+        background 0.3s var(--admin-transition),
+        border-color 0.3s var(--admin-transition);
+}
+
+
+.admin-submit:hover {
+    color: var(--bg-primary);
+    background: var(--accent-gold);
+    border-color: var(--accent-gold);
+}
+
