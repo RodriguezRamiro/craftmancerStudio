@@ -76,11 +76,20 @@ a {
 
 
 
+/* =====================================================
+   2. DASHBOARD CONTAINER
+===================================================== */
+
 .admin-dashboard {
-    width: min(calc(100% - 3rem), var(--container));
+    width: min(
+        calc(100% - (var(--admin-gutter) * 2)),
+        var(--admin-container)
+    );
+
     margin: 0 auto;
-    padding: var(--space-xl) 0;
+    padding: 3rem 0 6rem;
 }
+
 
 
 .admin-dashboard-header {
