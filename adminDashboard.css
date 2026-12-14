@@ -251,24 +251,33 @@ a {
     display: block;
 }
 
-
-/* Sign-out button */
+/* =====================================================
+   6. ADMIN BUTTON SYSTEM
+===================================================== */
 
 .admin-submit {
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
     min-height: 2.5rem;
 
-    padding: 0.65rem 1.25rem;
+    padding: 0.65rem 1.2rem;
 
     color: var(--text-primary);
     background: transparent;
 
     border: 1px solid var(--border-strong);
+    border-radius: var(--admin-radius);
 
-    font-size: 0.7rem;
+    font-size: 0.68rem;
     font-weight: 400;
 
-    letter-spacing: 0.14em;
+    letter-spacing: 0.12em;
     text-transform: uppercase;
+
+    text-align: center;
 
     transition:
         color 0.3s var(--admin-transition),
@@ -277,9 +286,17 @@ a {
 }
 
 
-.admin-submit:hover {
+.admin-submit:hover:not(:disabled) {
+
     color: var(--bg-primary);
+
     background: var(--accent-gold);
     border-color: var(--accent-gold);
 }
 
+
+/* Sign out */
+
+#admin-sign-out {
+    white-space: nowrap;
+}
