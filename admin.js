@@ -66,7 +66,7 @@ forgotPasswordLink.addEventListener("click", async (event) => {
             email,
             {
                 redirectTo:
-                    `${window.location.origin}/reset-password.html`
+                    `${window.location.origin}/resetPassword.html`
             }
         );
 
