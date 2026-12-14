@@ -1,4 +1,4 @@
-/* //galleryTemplate/admin-dashboard.js */
+/* //galleryTemplate/adminDashboard.js */
 
 const dashboardMessage = document.querySelector("#dashboard-message");
 
@@ -961,7 +961,7 @@ const artworkData = {
     addArtworkForm.reset();
 
     addArtworkTitle.textContent = "Add Artwork";
-    
+
     saveArtworkButton.textContent = "Save Artwork";
 
     addArtworkPanel.hidden = true;
