@@ -92,218 +92,79 @@ a {
 
 
 
+/* =====================================================
+   3. DASHBOARD HEADER
+===================================================== */
+
 .admin-dashboard-header {
     display: flex;
-    justify-content: space-between;
-    align-items: flex-start;
+    flex-direction: column;
     gap: 2rem;
-    padding-bottom: var(--space-xl);
+
+    padding-bottom: 2.5rem;
+
     border-bottom: 1px solid var(--border);
 }
 
 
-.admin-dashboard-header h1 {
-    margin-bottom: 0.5rem;
-}
-
-
-.admin-overview {
-    padding: var(--space-xl) 0;
-}
-
-
-.admin-overview h2,
-.admin-section h2 {
-    margin-bottom: var(--space-lg);
-}
-
-
-.admin-overview-grid {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 1px;
-    background: var(--border);
-    border: 1px solid var(--border);
-}
-
-
-.admin-stat {
-    background: var(--surface);
-    padding: 2rem;
+.admin-dashboard-brand {
     display: flex;
-    flex-direction: column;
-    gap: 0.5rem;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1.5rem;
 }
 
 
-.admin-stat-number {
-    font-family: "Cormorant Garamond", serif;
-    font-size: 3rem;
-    line-height: 1;
-    color: var(--heading);
-}
+.admin-eyebrow {
+    margin: 0;
 
+    color: var(--accent-gold);
 
-.admin-stat-label {
-    color: var(--text-light);
-    font-size: 0.875rem;
-    letter-spacing: 0.05em;
+    font-size: 0.7rem;
+    font-weight: 400;
+
+    letter-spacing: 0.24em;
     text-transform: uppercase;
 }
 
 
-.admin-section {
-    padding: var(--space-xl) 0;
-    border-top: 1px solid var(--border);
+.admin-gallery-link {
+    color: var(--text-secondary);
+
+    font-size: 0.75rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+
+    text-decoration: none;
+
+    transition:
+        color 0.3s var(--admin-transition);
 }
 
 
-.admin-section-header {
+.admin-gallery-link:hover {
+    color: var(--accent-gold);
+}
+
+
+.admin-dashboard-heading {
     display: flex;
     justify-content: space-between;
     align-items: flex-end;
     gap: 2rem;
-    margin-bottom: var(--space-lg);
 }
 
 
-.admin-artwork-list,
-.admin-exhibition-list {
-    display: grid;
-    gap: 1rem;
+.admin-dashboard-heading h1 {
+    margin: 0 0 0.5rem;
+
+    font-size: clamp(2.5rem, 5vw, 4rem);
 }
 
 
-@media (max-width: 700px) {
-
-    .admin-dashboard-header,
-    .admin-section-header {
-        flex-direction: column;
-        align-items: flex-start;
-    }
-
-
-    .admin-overview-grid {
-        grid-template-columns: 1fr;
-    }
-
-}
-
-/* =====================================================
-   ADMIN ARTWORK CARDS
-===================================================== */
-
-.admin-artwork-item {
-    display: grid;
-    grid-template-columns: 140px 1fr;
-    gap: 2rem;
-    padding: 1.5rem;
-    background: var(--surface);
-    border: 1px solid var(--border);
-}
-
-.admin-artwork-image {
-    width: 140px;
-    aspect-ratio: 4 / 5;
-    overflow: hidden;
-    background: var(--surface-alt);
-}
-
-.admin-artwork-image img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    display: block;
-}
-
-.admin-artwork-details {
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    gap: 0.5rem;
-}
-
-.admin-artwork-details .admin-eyebrow {
-    margin-bottom: 0;
-}
-
-.admin-artwork-details h3 {
+.admin-intro {
     margin: 0;
-}
 
-.admin-artwork-details p {
-    margin: 0;
-}
-
-.admin-artwork-details p:last-child {
-    color: var(--text-light);
-    font-size: 0.875rem;
-    letter-spacing: 0.03em;
-}
-
-/* =====================================================
-   ADMIN ARTWORK CARDS — MOBILE
-===================================================== */
-
-@media (max-width: 600px) {
-
-    .admin-artwork-item {
-        grid-template-columns: 90px 1fr;
-        gap: 1rem;
-        padding: 1rem;
-    }
-
-    .admin-artwork-image {
-        width: 90px;
-    }
-
-}
-
-/* =====================================================
-   ADD ARTWORK FORM
-===================================================== */
-
-.admin-form-section {
-    background: var(--surface);
-    padding: 2rem;
-    border: 1px solid var(--border);
-}
-
-.admin-form-grid {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 1.5rem;
-}
-
-.admin-field-full {
-    grid-column: 1 / -1;
-}
-
-.admin-field textarea {
-    width: 100%;
-    resize: vertical;
-    min-height: 160px;
-}
-
-
-.admin-form-actions {
-    margin-top: 2rem;
-    display: flex;
-    justify-content: flex-start;
-}
-
-@media (max-width: 700px) {
-
-    .admin-form-section {
-        padding: 1.25rem;
-    }
-
-    .admin-form-grid {
-        grid-template-columns: 1fr;
-    }
-
-    .admin-field-full {
-        grid-column: auto;
-    }
-
+    color: var(--text-secondary);
+    font-size: 0.9rem;
 }
