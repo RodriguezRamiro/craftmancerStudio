@@ -406,3 +406,118 @@ a {
     display: grid;
     gap: 1.25rem;
 }
+
+
+
+/* =====================================================
+   9. ARTWORK MANAGEMENT CARDS
+===================================================== */
+
+.admin-artwork-item {
+
+    display: grid;
+    grid-template-columns: 150px minmax(0, 1fr);
+    gap: 2rem;
+
+    padding: 1.5rem;
+
+    background: var(--bg-elevated);
+
+    border: 1px solid var(--border);
+
+    transition:
+        border-color 0.3s var(--admin-transition),
+        background 0.3s var(--admin-transition);
+}
+
+
+.admin-artwork-item:hover {
+    border-color: var(--border-strong);
+}
+
+
+/* Artwork image */
+
+.admin-artwork-image {
+
+    width: 150px;
+    aspect-ratio: 4 / 5;
+
+    overflow: hidden;
+
+    background: var(--bg-secondary);
+}
+
+
+.admin-artwork-image img {
+
+    display: block;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: contain;
+
+    transition:
+        transform 0.6s var(--admin-transition);
+}
+
+
+.admin-artwork-item:hover .admin-artwork-image img {
+    transform: scale(1.025);
+}
+
+
+/* Artwork information */
+
+.admin-artwork-details {
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+
+    gap: 0.65rem;
+
+    min-width: 0;
+}
+
+
+.admin-artwork-details .admin-eyebrow {
+    margin-bottom: 0.1rem;
+}
+
+
+.admin-artwork-details h3 {
+    margin: 0;
+}
+
+
+.admin-artwork-details p {
+
+    margin: 0;
+
+    color: var(--text-secondary);
+
+    font-size: 0.85rem;
+}
+
+
+.admin-artwork-details p:last-of-type {
+
+    color: var(--text-muted);
+
+    font-size: 0.7rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+
+/* Artwork management buttons */
+
+.admin-artwork-details .admin-submit {
+
+    margin-top: 0.4rem;
+    margin-right: 0.4rem;
+}
+
