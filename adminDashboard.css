@@ -521,3 +521,80 @@ a {
     margin-right: 0.4rem;
 }
 
+/* =====================================================
+   10. EXHIBITION MANAGEMENT CARDS
+===================================================== */
+
+.admin-exhibition-item {
+
+    padding: 2rem;
+
+    background: var(--bg-elevated);
+
+    border: 1px solid var(--border);
+
+    transition:
+        border-color 0.3s var(--admin-transition),
+        background 0.3s var(--admin-transition);
+}
+
+
+.admin-exhibition-item:hover {
+    border-color: var(--border-strong);
+}
+
+
+.admin-exhibition-details {
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+
+    gap: 0.75rem;
+}
+
+
+.admin-exhibition-details .admin-eyebrow {
+    margin-bottom: 0.15rem;
+}
+
+
+.admin-exhibition-details h3 {
+    margin: 0;
+}
+
+
+.admin-exhibition-status {
+
+    margin: 0;
+
+    color: var(--accent-gold);
+
+    font-size: 0.7rem;
+    font-weight: 400;
+
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+}
+
+
+.admin-exhibition-description {
+
+    max-width: 760px;
+
+    margin: 0;
+
+    color: var(--text-secondary);
+
+    font-size: 0.9rem;
+}
+
+
+.admin-exhibition-actions {
+
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+
+    margin-top: 0.75rem;
+}
