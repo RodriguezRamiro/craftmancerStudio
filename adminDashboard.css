@@ -610,7 +610,7 @@ a {
 
     padding: clamp(1.5rem, 4vw, 3rem);
 
-    background: var(--bg-elevated);
+    background: var(--bg-secondary);
 
     border: 1px solid var(--border);
 }
