@@ -801,3 +801,27 @@ a {
 #dashboard-message {
     margin-top: 1.5rem;
 }
+
+
+/* =====================================================
+   13. DESTRUCTIVE ACTIONS
+===================================================== */
+
+#delete-exhibition-button,
+.delete-artwork-button {
+
+    border-color: rgba(133, 43, 34, 0.45);
+
+    color: var(--accent-rubedo);
+}
+
+
+#delete-exhibition-button:hover:not(:disabled),
+.delete-artwork-button:hover:not(:disabled) {
+
+    color: var(--bg-primary);
+
+    background: var(--accent-rubedo);
+    border-color: var(--accent-rubedo);
+}
+
