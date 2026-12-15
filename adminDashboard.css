@@ -825,3 +825,153 @@ a {
     border-color: var(--accent-rubedo);
 }
 
+
+/* =====================================================
+   14. RESPONSIVE — TABLET
+===================================================== */
+
+@media (max-width: 900px) {
+
+    .admin-dashboard {
+        padding-top: 2.75rem;
+    }
+
+
+    .admin-artwork-item {
+
+        grid-template-columns: 125px minmax(0, 1fr);
+        gap: 1.5rem;
+    }
+
+
+    .admin-artwork-image {
+        width: 125px;
+    }
+
+
+    .admin-stat {
+        padding: 1.5rem;
+    }
+
+}
+
+
+/* =====================================================
+   15. RESPONSIVE — MOBILE
+===================================================== */
+
+@media (max-width: 700px) {
+
+    .admin-dashboard {
+        padding-top: 2rem;
+        padding-bottom: 4rem;
+    }
+
+
+    .admin-dashboard-header {
+        gap: 1.75rem;
+        padding-bottom: 2rem;
+    }
+
+
+    .admin-dashboard-brand {
+
+        align-items: flex-start;
+        flex-direction: column;
+
+        gap: 0.45rem;
+    }
+
+
+    .admin-dashboard-heading {
+
+        align-items: flex-start;
+        flex-direction: column;
+
+        gap: 1.5rem;
+    }
+
+
+    .admin-dashboard-actions {
+        width: 100%;
+        justify-content: flex-start;
+    }
+
+
+    .admin-overview,
+    .admin-section {
+        padding: 2.5rem 0;
+    }
+
+
+    .admin-overview-grid {
+        grid-template-columns: 1fr;
+    }
+
+
+    .admin-stat {
+        min-height: 120px;
+        padding: 1.5rem;
+    }
+
+
+    .admin-section-header {
+
+        align-items: flex-start;
+        flex-direction: column;
+
+        gap: 1.25rem;
+    }
+
+
+    .admin-artwork-item {
+
+        grid-template-columns: 95px minmax(0, 1fr);
+
+        gap: 1rem;
+        padding: 1rem;
+    }
+
+
+    .admin-artwork-image {
+        width: 95px;
+    }
+
+
+    .admin-artwork-details h3 {
+        font-size: 1.35rem;
+    }
+
+
+    .admin-artwork-details .admin-submit {
+        margin-right: 0;
+    }
+
+
+    .admin-exhibition-item {
+        padding: 1.5rem;
+    }
+
+
+    .admin-form-grid {
+        grid-template-columns: 1fr;
+    }
+
+
+    .admin-field-full {
+        grid-column: auto;
+    }
+
+
+    .admin-form-actions {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+
+    .admin-form-actions .admin-submit {
+        width: 100%;
+    }
+
+}
+
