@@ -368,3 +368,41 @@ a {
     letter-spacing: 0.15em;
     text-transform: uppercase;
 }
+
+
+/* =====================================================
+   8. DASHBOARD CONTENT SECTIONS
+===================================================== */
+
+.admin-section {
+
+    padding: 3.5rem 0;
+
+    border-top: 1px solid var(--border);
+}
+
+
+.admin-section-header {
+
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 2rem;
+
+    margin-bottom: 2rem;
+}
+
+
+.admin-section-header h2 {
+    margin-bottom: 0;
+}
+
+
+/* Lists */
+
+.admin-artwork-list,
+.admin-exhibition-list {
+
+    display: grid;
+    gap: 1.25rem;
+}
