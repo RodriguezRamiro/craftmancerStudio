@@ -329,25 +329,31 @@ CSS
    .admin-overview-grid {
      display: grid;
      grid-template-columns: repeat(3, minmax(0, 1fr));
-     border-top: 1px solid var(--border-strong);
-     border-bottom: 1px solid var(--border);
-     border-left: 1px solid var(--border);
+     gap: 1.25rem;
+    border: none;
    }
 
    .admin-stat {
-     position: relative;
-     background-color: var(--bg-secondary);
-     border-right: 1px solid var(--border);
-     padding: 2rem 1.75rem;
-     display: flex;
-     flex-direction: column;
-     gap: 0.65rem;
-     transition: background-color 0.4s ease;
-   }
+    position: relative;
+    background-color: var(--bg-elevated);
+    border: 1px solid var(--border-strong);
+    padding: 2rem 1.75rem;
 
-   .admin-stat:hover {
-     background-color: var(--bg-elevated);
-   }
+    display: flex;
+    flex-direction: column;
+    gap: 0.65rem;
+
+    transition:
+        background-color 0.4s ease,
+        border-color 0.4s ease,
+        transform 0.4s ease;
+}
+
+.admin-stat:hover {
+    background-color: var(--bg-secondary);
+    border-color: var(--accent-gold);
+    transform: translateY(-2px);
+}
 
    .admin-stat::before {
      font-family: var(--font-sans);
