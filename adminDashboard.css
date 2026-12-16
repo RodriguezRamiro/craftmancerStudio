@@ -1,28 +1,49 @@
-/* =====================================================
-   CRAFTMANCER STUDIOS
-   ADMIN DASHBOARD
-   FOUNDATION & HEADER
-===================================================== */
+CSS
+/* ==========================================================================
+   CRAFTMANCER STUDIOS — ARTIST DASHBOARD
+   ========================================================================== */
 
+/* ==========================================================================
+   1. HERMETIC PALETTE & DASHBOARD TOKENS
+   ========================================================================== */
+   :root {
+    /* ALBEDO (Light Mode: Aged Vellum & Iron Gall Ink) */
+    --bg-primary: #eae6df;
+    --bg-secondary: #e1dcd2;
+    --bg-elevated: #f3f0ea;
+    --text-primary: #171513;
+    --text-secondary: #4e4942;
+    --text-muted: #7d756b;
+    --accent-gold: #9a7532;     /* Burnished Sol / Gold */
+    --accent-rubedo: #852b22;   /* Cinnabar / Philosopher's Stone */
+    --border: rgba(23, 21, 19, 0.16);
+    --border-strong: rgba(154, 117, 50, 0.45);
 
+    /* Typography */
+    --font-serif: 'Cormorant Garamond', Georgia, serif;
+    --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
 
-/* =====================================================
-   1. DASHBOARD FOUNDATION
-===================================================== */
-
-:root {
-
+    /* Geometry & Motion */
     --admin-container: 1280px;
     --admin-gutter: clamp(1.25rem, 4vw, 3.5rem);
+    --admin-radius: 0px;
+    --ease-esoteric: cubic-bezier(0.22, 1, 0.36, 1);
+  }
 
-    --admin-space-sm: 0.75rem;
-    --admin-space-md: 1.5rem;
-    --admin-space-lg: 2.5rem;
-    --admin-space-xl: 4rem;
-
-    --admin-transition: cubic-bezier(0.22, 1, 0.36, 1);
-
-}
+  /* NIGREDO (Dark Mode: Obsidian & Illuminated Gold Leaf) */
+  [data-theme="dark"],
+  body.dark-mode {
+    --bg-primary: #0a0908;
+    --bg-secondary: #110f0d;
+    --bg-elevated: #171412;
+    --text-primary: #e8e2d6;
+    --text-secondary: #9c9488;
+    --text-muted: #635c53;
+    --accent-gold: #c8a256;
+    --accent-rubedo: #a83c30;
+    --border: rgba(200, 162, 86, 0.14);
+    --border-strong: rgba(200, 162, 86, 0.42);
+  }
 
 
 *,
