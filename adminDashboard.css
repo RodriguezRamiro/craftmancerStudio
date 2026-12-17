@@ -429,15 +429,17 @@ CSS
    }
 
    .admin-artwork-image {
-     width: 150px;
-     aspect-ratio: 4 / 5;
-     overflow: hidden;
-     background-color: #060505;
-     border: 1px solid var(--border);
-     padding: 0.35rem;
+    width: 150px;
+    aspect-ratio: 4 / 5;
 
-     aling-self: center;
-   }
+    justify-self: center;
+    align-self: center;
+
+    overflow: hidden;
+    background-color: #060505;
+    border: 1px solid var(--border);
+    padding: 0.35rem;
+}
 
    .admin-artwork-image img {
      display: block;
