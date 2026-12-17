@@ -435,6 +435,8 @@ CSS
      background-color: #060505;
      border: 1px solid var(--border);
      padding: 0.35rem;
+
+     aling-self: center;
    }
 
    .admin-artwork-image img {
