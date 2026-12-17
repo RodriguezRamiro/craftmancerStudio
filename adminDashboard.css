@@ -412,16 +412,22 @@ CSS
    /* ==========================================================================
       8. ARTWORK & EXHIBITION FOLIO CARDS
       ========================================================================== */
-   .admin-artwork-item {
-     position: relative;
-     display: grid;
-     grid-template-columns: 150px minmax(0, 1fr);
-     gap: 2rem;
-     padding: 1.5rem;
-     background-color: var(--bg-secondary);
-     border: 1px solid var(--border);
-     transition: border-color 0.4s var(--ease-esoteric), background-color 0.4s var(--ease-esoteric);
-   }
+      .admin-artwork-item {
+        display: grid;
+        grid-template-columns: 180px minmax(0, 1fr);
+        align-items: center;
+        gap: 2.5rem;
+
+        width: 100%;
+        padding: 2rem;
+
+        background-color: var(--bg-secondary);
+        border: 1px solid var(--border);
+
+        transition:
+            border-color 0.4s var(--ease-esoteric),
+            background-color 0.4s var(--ease-esoteric);
+    }
 
    .admin-artwork-item:hover {
      border-color: var(--border-strong);
