@@ -735,6 +735,11 @@ CSS
        gap: 1.5rem;
      }
 
+     .admin-artwork-actions {
+        grid-column: 2;
+        justify-content: flex-start;
+    }
+
      .admin-artwork-image {
        width: 125px;
      }
@@ -795,4 +800,8 @@ CSS
        width: 100%;
        max-width: 180px;
      }
+     .admin-artwork-actions {
+        grid-column: 1;
+        justify-content: flex-start;
+    }
    }
