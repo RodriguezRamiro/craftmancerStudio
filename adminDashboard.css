@@ -488,12 +488,6 @@ CSS
      text-transform: uppercase;
    }
 
-   .admin-artwork-details .admin-submit {
-     margin-top: 0.65rem;
-     margin-right: 0.5rem;
-   }
-
-
 
    .admin-artwork-actions {
     display: flex;
