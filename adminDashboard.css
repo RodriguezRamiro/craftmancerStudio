@@ -413,13 +413,14 @@ CSS
       8. ARTWORK & EXHIBITION FOLIO CARDS
       ========================================================================== */
       .admin-artwork-item {
+        position: relative;
         display: grid;
         grid-template-columns: 180px minmax(0, 1fr);
         align-items: center;
-        gap: 2.5rem;
+        gap: 2rem;
 
         width: 100%;
-        padding: 2rem;
+        padding: 1.5rem;
 
         background-color: var(--bg-secondary);
         border: 1px solid var(--border);
@@ -491,6 +492,21 @@ CSS
      margin-top: 0.65rem;
      margin-right: 0.5rem;
    }
+
+
+
+   .admin-artwork-actions {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+    gap: 0.65rem;
+}
+
+.admin-artwork-actions .admin-submit {
+    margin: 0;
+}
+
 
    /* Exhibition Cards (Tractate Style) */
    .admin-exhibition-item {
