@@ -435,18 +435,16 @@ CSS
    }
 
    .admin-artwork-image {
+    width: 150px;
+    aspect-ratio: 4 / 5;
 
-    .admin-artwork-image {
-        width: 150px;
-        aspect-ratio: 4 / 5;
-        justify-self: center;
+    justify-self: center;
 
-        overflow: hidden;
-        background-color: #060505;
-        border: 1px solid var(--border);
-        padding: 0.35rem;
-    }
-
+    overflow: hidden;
+    background-color: #060505;
+    border: 1px solid var(--border);
+    padding: 0.35rem;
+}
    .admin-artwork-image img {
      display: block;
      width: 100%;
