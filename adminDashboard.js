@@ -1474,6 +1474,10 @@ function renderDashboardArtworks(artworks) {
                             : ""}
                     </p>
 
+                </div>
+
+                <div class="admin-artwork-actions">
+
                 <button
                         type="button"
                         class="admin-submit edit-artwork-button"
