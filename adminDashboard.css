@@ -421,6 +421,7 @@ CSS
             "actions details";
 
         align-items: center;
+        justify-items: start;
         gap: 1rem 2rem;
 
         width: 100%;
