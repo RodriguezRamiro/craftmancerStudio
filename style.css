@@ -866,6 +866,10 @@
   }
 
   @media (max-width: 720px) {
+
+    .arrival-layout {
+      grid-template-columns: 1fr;
+    }
     .menu-toggle {
       display: flex;
       flex-direction: column;

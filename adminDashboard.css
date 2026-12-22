@@ -499,15 +499,19 @@ CSS
    .admin-artwork-actions {
     grid-area:actions;
     display: flex;
+    flex-direction: row;
     align-items: center;
-    justify-content: center;
+    justify-content: flex-start;
     flex-wrap: wrap;
+
     gap: 0.5rem;
+    width: 100%;
 }
 
 .admin-artwork-actions .admin-submit {
     margin: 0;
-    padding-inline: 0.85rem
+    padding: 0.6rem 0.8rem;
+    min-height: 2.25rem;
 }
 
 
@@ -775,15 +779,16 @@ CSS
        border-bottom: none;
      }
 
-     .admin-artwork-item {
-       grid-template-columns: 95px minmax(0, 1fr);
-       gap: 1rem;
-       padding: 1.15rem;
-     }
+     @media (max-width: 720px) {
+        .admin-artwork-item {
+            grid-template-columns: 95px minmax(0, 1fr);
+            padding: 1.15rem;
+        }
 
-     .admin-artwork-image {
-       width: 95px;
-     }
+        .admin-artwork-image {
+            width: 95px;
+        }
+    }
 
      .admin-form-grid {
        grid-template-columns: 1fr;
