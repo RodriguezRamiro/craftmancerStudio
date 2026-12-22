@@ -420,8 +420,7 @@ CSS
             "image details"
             "image actions";
 
-        align-items: end;
-        justify-items: start;
+        align-items: center;
         gap: 1rem 2rem;
 
         width: 100%;
