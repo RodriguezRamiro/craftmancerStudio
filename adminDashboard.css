@@ -418,7 +418,7 @@ CSS
         grid-template-columns: 180px minmax(0, 1fr);
         grid-template-areas:
             "image details"
-            "actions details";
+            "image actions";
 
         align-items: center;
         justify-items: start;
