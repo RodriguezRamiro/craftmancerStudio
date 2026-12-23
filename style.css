@@ -511,6 +511,22 @@
   text-align: right;
 }
 
+/* Artwork actions */
+.collection-grid .artwork-actions {
+  grid-area: actions;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  padding-top: 0.85rem;
+  margin-top: 0.4rem;
+  border-top: 1px solid var(--border);
+}
+
+.collection-grid .artwork-actions .text-link {
+  justify-content: center;
+  font-size: 0.68rem;
+  letter-spacing: 0.12em;
+}
 
   /* ==========================================================================
      7. THE ATELIER, FOUR ELEMENTS (PRACTICE) & CODEX (JOURNAL)
