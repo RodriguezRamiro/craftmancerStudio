@@ -528,6 +528,24 @@
   letter-spacing: 0.12em;
 }
 
+/* Inquiry action */
+.collection-grid .viewer-inquiry {
+  grid-area: inquiry;
+  justify-content: center;
+  padding-top: 0.2rem;
+}
+
+.collection-grid .viewer-inquiry .text-link {
+  font-size: 0.68rem;
+  letter-spacing: 0.12em;
+  border-bottom-color: transparent;
+  color: var(--accent-gold);
+}
+
+.collection-grid .viewer-inquiry .text-link:hover {
+  border-bottom-color: var(--accent-gold);
+}
+
   /* ==========================================================================
      7. THE ATELIER, FOUR ELEMENTS (PRACTICE) & CODEX (JOURNAL)
      ========================================================================== */
