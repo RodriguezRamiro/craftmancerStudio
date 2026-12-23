@@ -743,7 +743,7 @@ CSS
       ========================================================================== */
    @media (max-width: 900px) {
      .admin-artwork-item {
-       grid-template-columns: 125px minmax(0, 1fr);
+       grid-template-columns: 95px minmax(0, 1fr);
        gap: 1.5rem;
      }
 
@@ -753,7 +753,7 @@ CSS
     }
 
      .admin-artwork-image {
-       width: 125px;
+       width: 95px;
      }
    }
 
@@ -778,7 +778,6 @@ CSS
        border-bottom: none;
      }
 
-     @media (max-width: 720px) {
         .admin-artwork-item {
             grid-template-columns: 95px minmax(0, 1fr);
             padding: 1.15rem;
@@ -787,7 +786,6 @@ CSS
         .admin-artwork-image {
             width: 95px;
         }
-    }
 
      .admin-form-grid {
        grid-template-columns: 1fr;
@@ -802,7 +800,7 @@ CSS
      .admin-form-actions .admin-submit {
        width: 100%;
      }
-   }
+    }
 
    @media (max-width: 420px) {
      .admin-artwork-item {
