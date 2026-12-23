@@ -481,6 +481,37 @@
   transition: border-color 0.35s ease;
 }
 
+.collection-grid .artwork-card:hover .artwork-caption {
+  border-color: var(--border-strong);
+}
+
+/* Artwork identity */
+.collection-grid .artwork-caption h3 {
+  grid-area: title;
+  font-size: 1.65rem;
+  margin-bottom: 0.1rem;
+}
+
+.collection-grid .artwork-caption .medium {
+  grid-area: medium;
+  font-size: 0.78rem;
+  color: var(--text-secondary);
+}
+
+.collection-grid .artwork-caption .year {
+  grid-area: year;
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}
+
+.collection-grid .artwork-caption .dimensions {
+  grid-area: dimensions;
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  text-align: right;
+}
+
+
   /* ==========================================================================
      7. THE ATELIER, FOUR ELEMENTS (PRACTICE) & CODEX (JOURNAL)
      ========================================================================== */
