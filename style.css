@@ -473,7 +473,7 @@
       "year dimensions"
       "actions actions"
       "inquiry inquiry";
-  gap: 0.45rem 1rem;
+  gap: 0.45rem;
 
   padding: 1.35rem 1.25rem;
   background-color: var(--bg-elevated);
