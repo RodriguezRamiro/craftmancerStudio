@@ -804,15 +804,25 @@ CSS
 
    @media (max-width: 420px) {
      .admin-artwork-item {
-       grid-template-columns: 1fr;
+       grid-template-columns: 85px minmax(0, 1fr);
+       padding: 1rem;
+       gap: 1rem;
      }
 
      .admin-artwork-image {
        width: 100%;
        max-width: 180px;
      }
+
      .admin-artwork-actions {
-        grid-column: 1;
+        grid-area: actions;
         justify-content: flex-start;
+        grid-column: 0.1rem;
+    }
+
+    .admin-artwork-actions .admin-submit {
+      padding: 0.5rem 0.6rem;
+      font-size: 0.6rem;
+      letter-spacing: 0.1rem;
     }
    }
