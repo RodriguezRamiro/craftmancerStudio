@@ -1,406 +1,469 @@
-### Technical Notes
+# CRAFTMANCER STUDIOS
+## Technical Notes & Development Record
 
-HTMl Structure
+**Project:** Craftmancer Studios
+**Current Development Phase:** Completed
+**Last Updated:** December 23, 2026
+**Status:** Published and operational
 
-<body>
+---
 
-<header>
+# 1. Project Overview
 
-Arrival
+Craftmancer Studios is a digital art gallery and online atelier presenting symbolic oil paintings through a curated exhibition experience.
 
-</header>
+The website combines an editorial-style public gallery with a private artist administration system.
 
-<main>
+The original design philosophy remains centered around:
 
-Current Exhibition
+- Natural light and chiaroscuro.
+- Symbolism and classical artistic influences.
+- Quiet, deliberate presentation.
+- Museum-inspired artwork displays.
+- Minimalist navigation and interaction.
+- A consistent visual identity across the public and administrative interfaces.
 
-Featured Work
+The website is designed to evolve as new bodies of artwork are produced and exhibitions are released.
 
-Collection
+---
 
-Atelier
+# 2. Original Design Vision
 
-Practice
+The initial website structure was organized around the following sections:
 
-Journal
+### Arrival
+An introduction to the artistic identity.
 
-Inquiry
+- Artistic Sham
+- Natural Light Atelier
+- Light. Shadow. Meaning.
+- Enter Exhibition
 
-</main>
+The arrival experience is intended to establish atmosphere rather than function as a conventional hero section.
 
-<footer>
+### Current Exhibition
+A featured body of work that changes as new exhibitions are released.
 
-</footer>
+### Featured Work
+A single oversized artwork presented in a museum-style layout.
 
-</body>
+Artwork information:
+- Catalog number
+- Title
+- Medium
+- Dimensions
+- Year
+- Artist statement
+- Observation link
 
+### Collection
+A curated gallery of individual artworks, each identified by its catalog number and metadata.
 
+### Atelier
+An introduction to the artist's practice and working environment.
 
-### Sections
+### Practice
+A presentation of the artistic disciplines and influences behind the work.
 
+- Oil Painting
+- Chiaroscuro
+- Symbolism
+- Classical Studies
 
-1 Arrival
+### Journal
+Studio notes and reflections on artistic subjects.
 
-This is no longer a Hero.
+- Light
+- Memory
+- Composition
 
-It's an arrival.
+### Inquiry
+A minimal contact interface for beginning a conversation.
 
-ARTISTIC SHAM
+### Footer
+The closing identity of the website:
 
-Natural Light Atelier
+- Artistic Sham
+- Natural Light Atelier
+- Current Exhibition
+- Journal
+- Inquiry
+- Created with intention.
 
-Light.
-Shadow.
-Meaning.
+---
 
-↓
+# 3. Technical Architecture
 
-Enter Exhibition
+The project uses a lightweight frontend with Supabase providing the backend infrastructure.
 
-Nothing else.
+### Technology Stack
 
-No clutter.
-
-2 Current Exhibition
-Current Exhibition
-
-The Weight of Time
-
-An exploration of memory,
-erosion and permanence.
-
-Observe Exhibition
-
-This changes whenever you release a new body of work.
-
-3 Featured Work
-
-A single oversized painting.
-
-Museum style.
-
-Painting
-
-Title
-
-Medium
-
-Dimensions
-
-Year
-
-Artist Statement
-
-Observe
-
-One painting.
-
-Lots of whitespace.
-
-4 Collection
-
-This becomes the masonry gallery.
-
-Every artwork gets
-
-001
-
-Painting
-
-Title
-
-Medium
-
-Year
-
-Observe →
-5 Atelier
-
-Instead of
-
-"About Me"
-
-The Atelier
-
-Light enters first.
-
-Paint follows.
-
-The work begins in silence...
-
-Alongside
-
-Studio photograph.
-
-6 Practice
-
-Small elegant cards.
-
-Oil Painting
-
-Chiaroscuro
-
-Symbolism
-
-Classical Studies
-7 Journal
-
-Not blogs.
-
-Studio Notes.
-
-On Light
-
-On Memory
-
-On Composition
-8 Inquiry
-
-Extremely quiet.
-
-Begin a Conversation
-
-Name
-
-Email
-
-Message
-
-Send Inquiry
-Footer
-
-Instead of
-
-©2026
-
-I'd rather finish with something like
-
-Artistic Sham
-
-Natural Light Atelier
-
-Current Exhibition
-
-Journal
-
-Inquiry
-
-—
-
-Created with intention.
-
-
-
-
-7-26-26
-small addition to add.
-create a gallery object were grouped
-paintigns go together.
-the fornt end displays the category changing
-all the paintings in the murals.
-render artwork via object endpoints
-rememebr to add the mural sort by murals?
-
-
-09-18-2026
-Current status
-
+**Frontend**
+- HTML5
+- CSS3
+- Vanilla JavaScript
+- Supabase JavaScript Client v2
+
+**Backend**
+- Supabase
+- PostgreSQL database
+- Supabase Storage
+- Supabase Authentication
+- Row Level Security (RLS)
+
+**Deployment**
+- GitHub — source control
+- Vercel — hosting and deployment
+
+### Application Structure
+
+The public website and private administrative interface operate as separate frontend experiences while sharing the same Supabase backend.
+
+General data flow:
+
+```text
+Visitor
+   |
+   v
 Craftmancer Studios
-→ Vercel
-→ Supabase: supabase-amber-plank
-→ PostgreSQL database
-→ Supabase Storage later for painting images
-→ Supabase Auth later for your private artist/admin area
-
-
-9-22-2026
-successfully completed the database foundation:
-
-✅ Supabase connected to Vercel
-✅ exhibitions table
-✅ artworks table
-✅ artworks linked to exhibitions
-✅ artworks RLS enabled
-✅ exhibitions RLS enabled
-✅ Public read policy for published artworks
-✅ Public read policy for published exhibitions
-✅ artworks Storage bucket
-✅ Private Supabase Auth user
-
-
-09-24-2026
-index.html
-   ↓
-Supabase JS
-   ↓
-supabase-test.js
-   └── creates shared Supabase client
-
-script.js
-   ↓
-SupabaseGallery.loadArtworks()
-   ↓
+   |
+   v
+HTML / CSS / JavaScript
+   |
+   v
+Supabase JavaScript Client
+   |
+   v
 Supabase
-   ↓
-001 — Enough
+   |
+   +-- PostgreSQL Database
+   |
+   +-- Storage
+   |
+   +-- Authentication
+```
 
+---
 
+# 4. Database Foundation
 
-09-26-2026
-The core gallery migration is working:
+**September 22, 2026**
 
-Supabase
-→ six Rubedo artworks
-→ published status
-→ featured status
-→ image URLs
-→ artwork metadata
+The initial database foundation was successfully completed.
 
-Frontend
-→ retrieves the data
-→ maps it into the existing Gallery system
-→ Enough remains featured
-→ the collection renders from the database
-→ existing viewer/gallery behavior continues working
+### Database Tables
 
-next major phase is the Artist Admin
+**artworks**
 
-09-28-26
-Established:
+Stores individual artwork records and their associated metadata.
 
-Admin page ✅
-Forgot password link ✅
-Supabase client ✅
-Recovery API call ✅
-Correct Vercel redirect ✅
-Reset page destination ✅
-Only blocker: email rate limit ⏳ 2 hours minimum hold.
+The system supports:
+- Artwork titles
+- Catalog numbers
+- Medium
+- Year
+- Dimensions
+- Descriptions
+- Image URLs
+- Exhibition assignments
+- Publication status
+- Featured status
+- Display ordering
+- Purchase URLs
 
-After some Time...
+**exhibitions**
 
-We have working
+Stores collections of artwork grouped into individual exhibitions.
 
-Artist Admin
-→ Forgot password
-→ Supabase sends recovery email
-→ Recovery link
-→ reset-password.html
-→ Recovery session
-→ New password
-→ updateUser()
-→ Password successfully changed
+Exhibitions provide the organizational structure for presenting related paintings as a unified body of work.
 
+### Database Relationships
 
-10-02-2026
-Add Artwork interface fully behaving on the front end
-without touching the database yet.
+Artworks are associated with exhibitions through the exhibition assignment field.
 
-Current state
-✅ Authentication
-✅ Dashboard session protection
-✅ Sign Out
-✅ Artwork loading
-✅ Artwork cards
-✅ Exhibition loading
-✅ Add Artwork button
-✅ Add Artwork panel
-✅ Open/close behavior
-✅ Clean console
-✅ No database mutations yet
+This allows the public interface to retrieve artwork according to its exhibition while maintaining individual artwork records.
 
+### Security
 
-10-07-2026
+The following foundation was established:
 
-now proven:
+- RLS enabled on artworks.
+- RLS enabled on exhibitions.
+- Public read access restricted to published artwork.
+- Public read access restricted to published exhibitions.
+- Authenticated administrative operations supported through database policies.
 
-✅ Form collects artwork data
-✅ Supabase authentication permits the write
-✅ RLS permits the authenticated write
-✅ Artwork record is created
-✅ Draft status is preserved
-✅ Authenticated users can read drafts
-✅ Public users remain restricted to published artwork
-✅ Dashboard refreshes and displays the new record
-✅ No console errors
+### Storage
 
+An artwork Storage bucket was created in Supabase.
 
-10-10-2026
+Artwork images are uploaded to Storage and their corresponding URLs are stored in the artwork records.
 
-Confirmation from both the Supabase data
-and the Artist Dashboard.
+---
 
-Image upload test results
+# 5. Public Gallery Development
 
-Image uploaded to Supabase Storage
-The image_url contains a valid-looking public Storage URL ending in .jpeg.
+**September 24–26, 2026**
 
-Database record saved
-The record has its own UUID, catalog number 09, title testImageUpload, and populated image_url field.
+The original static gallery was successfully connected to Supabase.
 
-Dashboard displays the image
-The image appears on the artwork card alongside the title and metadata.
+### Data Retrieval
 
-Dashboard refresh works
-The count increased from 8 to 9 artworks, and the new record appeared in the collection.
+The frontend retrieves published artwork and exhibition information from the database.
 
+The gallery then maps the returned records into the existing presentation system.
 
-10-12-2026
-Authentication: The dashboard session is valid.
+### Initial Migration Results
 
-Artwork editing: artwork updated successfully. confirms the edit handler completed successfully.
-Publishing: Artwork published successfully. confirms the database updated the artwork's published field to true.
+- Six Rubedo artworks retrieved successfully.
+- Artwork metadata loaded from Supabase.
+- Image URLs retrieved successfully.
+- Featured artwork selection operational.
+- Collection populated dynamically.
+- Existing gallery and artwork viewer behavior preserved.
 
-Unpublishing: Arwork unpublished successfully. confirms the artwork was returned to draft status. The misspelling of “Artwork” in that log is cosmetic.
-Dashboard refresh: Each operation reloads the artwork list, which continues to show all 10 records.
+The migration established the foundation for a database-driven exhibition experience without requiring the original gallery interface to be rebuilt.
 
-10/13/2026
+---
 
-Admin Dashboard Progress.
+# 6. Artist Administration System
 
-Add Artwork panel opens correctly
-Cancel closes and resets the form
-Artwork image uploads successfully
-New artwork saves to Supabase
-Form closes after a successful save
-Existing artwork loads into Edit mode
-Edits save without creating duplicate records
-Publish and Unpublish work on the public gallery
+The private Artist Admin interface was developed to manage the gallery without requiring direct database manipulation.
 
-10-14-2026
+### Authentication
 
-Artwork management workflow now supports:
-Creating artwork records and uploading images.
-Editing existing artwork and replacing its image.
-Publishing and unpublishing artwork.
-Deleting artwork records and their associated Storage images.
-Refreshing the dashboard list and counts after changes.
+Implemented functionality:
 
-10-22-2026
+- Administrator login.
+- Supabase authentication.
+- Dashboard session protection.
+- Sign out.
+- Forgot password.
+- Password recovery through email.
+- Password reset through the recovery session.
 
-Current stage includes:
-Working exhibition creation and editing workflow.
-saves new record as drafts, assings display order and handles empty descriptions.
-Editing exhibitions loads existing data and updates the correct database row without creating
-duplicates
-Form reset and cacellation, resets the editing state and restores the new exhibition labels.
+The dashboard is protected by an authenticated session check.
 
-11-16-2026
+### Artwork Management
 
-Admin dahsboard Progress:
-Dashboard status message selector updated.
-Newly created exhibitions appear immidiatly in artwork assingment options.
-Newest artwork appears first in the admin dashboard.
-Exhibition ordering remains based on creation sequence.
-Exhibition editing works.
-Exhibition deletion implemented and confirmed working. preserving assinged artwork and images."
+The dashboard supports the complete artwork management workflow:
 
+- Create new artwork records.
+- Upload artwork images.
+- Edit existing artwork.
+- Replace existing images.
+- Publish artwork.
+- Unpublish artwork.
+- Delete artwork records.
+- Remove associated Storage images.
+- Refresh artwork listings and dashboard counts.
 
-11-18-2026
-Automatic numbering:
-New artwork receives the next available catalog number.
+### Exhibition Management
 
-Sequence synchronization:
-Changing a catalog number updates sort_order and moves the artwork accordingly.
+The dashboard also supports exhibition administration:
 
-Duplicate prevention:
-The dashboard rejects a catalog number already assigned to another artwork.
+- Create exhibitions.
+- Edit existing exhibitions.
+- Assign artwork to exhibitions.
+- Set exhibition display order.
+- Handle empty descriptions.
+- Delete exhibitions.
+- Preserve assigned artwork and associated images when an exhibition is deleted.
+
+### Catalog Numbering
+
+Automatic catalog numbering was implemented.
+
+The system supports:
+
+- Assigning the next available catalog number to new artwork.
+- Synchronizing catalog number changes with `sort_order`.
+- Updating artwork display order when catalog numbers change.
+- Preventing duplicate catalog numbers.
+
+### Dashboard Behavior
+
+Additional functionality includes:
+
+- Artwork and exhibition counts.
+- Artwork status information.
+- Dashboard status messages.
+- New exhibitions appearing in artwork assignment options.
+- Newest artwork appearing first in the administrative listing.
+- Exhibition ordering based on the established creation sequence.
+
+---
+
+# 7. Shared Theme System
+
+The site uses a shared theme implementation through `theme.js`.
+
+### Theme Behavior
+
+- Light and dark themes.
+- Persistent theme preference using local storage.
+- Theme preference retained between pages.
+- Shared theme toggle behavior.
+- Theme state applied through the document's `data-theme` attribute.
+
+The implementation allows the public gallery and administrative pages to maintain consistent theme behavior without duplicating the underlying JavaScript logic.
+
+### Visual Identity
+
+The visual system is based on an aged vellum and obsidian palette.
+
+Primary design elements include:
+
+- Cormorant Garamond.
+- Inter.
+- Muted gold accents.
+- Rubedo red accents.
+- Restrained borders.
+- Generous spacing.
+- Museum-inspired artwork presentation.
+- Minimal interface ornamentation.
+
+Each page maintains its own stylesheet while following the shared visual language.
+
+---
+
+# 8. Development History
+
+### July 26, 2026
+Initial planning for grouped artwork collections.
+
+The early concept proposed organizing paintings into larger gallery objects, allowing the frontend to display artworks according to their assigned grouping.
+
+This concept later developed into the exhibition system.
+
+### September 18, 2026
+Backend infrastructure selected and project architecture established.
+
+- Vercel hosting.
+- Supabase project.
+- PostgreSQL database.
+- Planned Storage integration.
+- Planned private artist administration.
+
+### September 22, 2026
+Database foundation completed.
+
+- Supabase connected to Vercel.
+- Artworks table created.
+- Exhibitions table created.
+- Artwork-to-exhibition relationship established.
+- RLS enabled.
+- Public read policies established.
+- Storage bucket created.
+- Private authentication account established.
+
+### September 24, 2026
+Initial Supabase client and frontend data connection established.
+
+### September 26, 2026
+Core gallery migration completed.
+
+Six Rubedo artworks were successfully retrieved and rendered from Supabase.
+
+### September 28, 2026
+Artist Admin authentication and password recovery completed.
+
+### October 2, 2026
+Initial artwork administration interface completed on the frontend.
+
+### October 7, 2026
+Artwork database creation successfully tested.
+
+Authenticated artwork creation and public publication restrictions confirmed.
+
+### October 10, 2026
+Image upload and Storage integration successfully tested.
+
+Artwork records and associated image URLs were saved and displayed in the dashboard.
+
+### October 12–14, 2026
+Artwork editing and publishing workflows completed.
+
+The dashboard successfully supported creation, editing, image replacement, publishing, unpublishing, and deletion.
+
+### October 22, 2026
+Exhibition creation and editing workflows implemented.
+
+### November 16, 2026
+Exhibition management expanded.
+
+- Exhibition editing.
+- Exhibition deletion.
+- Artwork assignment behavior.
+- Dashboard status improvements.
+- Artwork ordering improvements.
+
+### November 18, 2026
+Automatic catalog numbering and sequence synchronization implemented.
+
+Duplicate catalog numbers prevented.
+
+### December 23, 2026
+Current development phase concluded.
+
+The public website and private Artist Admin system are published and operational.
+
+The interface, styling, navigation, theme behavior, artwork management, and exhibition management have been reviewed and polished.
+
+No outstanding errors or major improvements have been identified that warrant delaying the conclusion of this development phase.
+
+---
+
+# 9. Current Project Status
+
+**Public Website**
+- Published through Vercel.
+- Supabase data retrieval operational.
+- Artwork presentation operational.
+- Exhibition presentation operational.
+- Theme switching operational.
+- Responsive layouts established.
+
+**Artist Administration**
+- Authentication operational.
+- Dashboard session protection operational.
+- Artwork management operational.
+- Image upload and replacement operational.
+- Exhibition management operational.
+- Catalog numbering operational.
+- Publishing controls operational.
+
+**Backend**
+- PostgreSQL database operational.
+- Storage integration operational.
+- Authentication operational.
+- RLS policies established.
+
+**Deployment**
+- GitHub repository established.
+- Vercel deployment operational.
+
+---
+
+# 10. Development Phase Conclusion
+
+The initial development objective has been achieved.
+
+Craftmancer Studios has progressed from a static artistic presentation into a functioning digital gallery supported by a database-driven exhibition system and a private artist administration interface.
+
+The current implementation provides the necessary foundation for ongoing artistic activity without requiring further structural development at this stage.
+
+Future changes may introduce additional features, refinements, or improvements as the gallery evolves.
+
+However, these additions are considered future development rather than unfinished work from the current phase.
+
+**Current phase: Complete.**
+
+**Project direction: Maintain, publish new artwork, develop new exhibitions, and allow the platform to evolve organically.**
+
+---
+
+*Craftmancer Studios*
+*Natural Light Atelier*
+
+*Created with intention.*
