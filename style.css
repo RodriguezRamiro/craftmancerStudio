@@ -457,6 +457,10 @@
     transition: border-color 0.5s ease, transform 1s var(--ease-esoteric);
   }
 
+  .collection-grid .artwork-card figure img {
+    margin-bottom: 0;
+}
+
   .collection-grid article:hover img,
   .collection-grid .artwork-card:hover img {
     border-color: var(--accent-gold);
