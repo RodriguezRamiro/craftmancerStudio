@@ -6,7 +6,7 @@ Craftmancer Studios is a digital art gallery presenting symbolic oil paintings t
 
 The platform combines a public-facing gallery with a private Artist Admin dashboard for managing artwork and exhibitions.
 
-**Live Website:** [Insert published website URL]
+**Live Website:** [https://gallery-template-three.vercel.app/]
 
 ---
 
@@ -71,21 +71,21 @@ The frontend uses vanilla JavaScript without a frontend framework.
 ```text
 galleryTemplate/
 │
-├── index.html
-├── style.css
-├── script.js
-│
-├── exhibitions.html
-├── exhibitions.css
-├── exhibitions.js
-│
 ├── admin.html
-├── adminLogin.css
 ├── admin.js
+├── adminLogin.css
 │
 ├── adminDashboard.html
-├── adminDashboard.css
 ├── adminDashboard.js
+├── adminDashboard.css
+│
+├── exhibitions.html
+├── exhibitions.js
+├── exhibitions.css
+│
+├── index.html
+├── script.js
+├── style.css
 │
 ├── resetPassword.html
 ├── resetPassword.js
