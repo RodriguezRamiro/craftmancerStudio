@@ -496,11 +496,12 @@ CSS
 
 
    .admin-artwork-actions {
-    grid-column: 1;
+    grid-area: actions;
+
     display: flex;
     flex-direction: row;
     align-items: center;
-    justify-content: center;
+    justify-content: flex-start;
     flex-wrap: wrap;
 
     gap: 0.5rem;
@@ -748,8 +749,8 @@ CSS
      }
 
      .admin-artwork-actions {
-        grid-column: 1;
-        justify-content: center;
+        grid-area: actions;
+        justify-content: flex-start;
     }
 
      .admin-artwork-image {
@@ -810,14 +811,13 @@ CSS
      }
 
      .admin-artwork-image {
-       width: 100%;
-       max-width: 180px;
+       max-width: 85px;
      }
 
      .admin-artwork-actions {
         grid-area: actions;
         justify-content: flex-start;
-        grid-column: 0.1rem;
+        gap: 0.4rem;
     }
 
     .admin-artwork-actions .admin-submit {
