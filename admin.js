@@ -1,4 +1,4 @@
-/* //galleryTemplate/admin.js */
+/* ./craftmancerStudio/admin.js */
 
 const loginForm = document.getElementById("admin-login-form");
 const loginMessage = document.getElementById("admin-login-message");
