@@ -6,7 +6,7 @@ Craftmancer Studios is a digital art gallery presenting symbolic oil paintings t
 
 The platform combines a public-facing gallery with a private Artist Admin dashboard for managing artwork and exhibitions.
 
-**Live Website:** [https://gallery-template-three.vercel.app/]
+**Live Website:** [https://craftmancerstudio.vercel.app]
 
 ---
 
@@ -69,7 +69,7 @@ The frontend uses vanilla JavaScript without a frontend framework.
 ## Project Structure
 
 ```text
-galleryTemplate/
+craftmancerStudio/
 │
 ├── admin.html
 ├── admin.js
@@ -153,11 +153,22 @@ Supabase Authentication protects the private Artist Admin interface.
 
 Row Level Security policies restrict public access to published content while allowing authenticated administrative operations according to the configured database policies.
 
+Authentication redirect configuration supports both the current and previous production domains.
+
 ---
 
 ## Development and Deployment
 
 The project is maintained through GitHub and deployed using Vercel.
+
+### Project Identification
+
+Component:                          Configuration
+Local project directory  | craftmancerStudio
+GitHub repository        | RodriguezRamiro/craftmancerStudio
+Production branch        | main
+Vercel project           | craftmancerstudio
+Production URL           | https://craftmancerstudio.vercel.app
 
 ### Local Development
 
@@ -182,6 +193,14 @@ git push origin main
 ```
 
 ---
+
+### Previous Production Address
+
+The previous Vercel production address remains configured:
+
+https://gallery-template-three.vercel.app
+
+It remains assigned to the same Vercel project alongside the new production address.
 
 ## Development Status
 
