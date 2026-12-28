@@ -1,9 +1,10 @@
 # CRAFTMANCER STUDIOS
 ## Technical Notes & Development Record
 
-**Project:** Craftmancer Studios
+**Project:** Craftmancer Studio
+**Public Identity:** Craftmancer Studios
 **Current Development Phase:** Completed
-**Last Updated:** December 23, 2026
+**Last Updated:** December 28, 2026
 **Status:** Published and operational
 
 ---
@@ -24,6 +25,8 @@ The original design philosophy remains centered around:
 - A consistent visual identity across the public and administrative interfaces.
 
 The website is designed to evolve as new bodies of artwork are produced and exhibitions are released.
+
+The development project is maintained under the name **Craftmancer Studio**, while **Craftmancer Studios** remains the public artistic identity.
 
 ---
 
@@ -412,12 +415,65 @@ The interface, styling, navigation, theme behavior, artwork management, and exhi
 
 No outstanding errors or major improvements have been identified that warrant delaying the conclusion of this development phase.
 
+### December 24–28, 2026
+Project identity and deployment rebranding completed.
+
+The development project was renamed from `galleryTemplate` to `craftmancerStudio`.
+
+The following changes were completed:
+
+- Local project folder renamed to `craftmancerStudio`.
+- GitHub repository renamed to `RodriguezRamiro/craftmancerStudio`.
+- GitHub remote updated and verified.
+- Vercel project renamed from `gallery-template` to `craftmancerstudio`.
+- Existing GitHub integration preserved.
+- Production branch `main` preserved.
+- Existing Vercel project ID retained.
+- New production domain added and validated.
+- Previous production domain retained.
+
+### December 28, 2026 — Production Verification
+
+The new production address was successfully tested.
+
+Verified functionality:
+
+- Public homepage loads.
+- Artwork presentation operational.
+- Exhibition page loads.
+- Navigation operational.
+- Light and dark theme switching operational.
+- Artist Admin login successful.
+- Supabase authentication operational.
+- Password recovery email successfully redirects to the new `resetPassword.html` route.
+
+The recovery redirect was verified, although a complete password-change submission was not performed during this transition.
+
+### Supabase Authentication Configuration
+
+The authentication redirect allowlist was updated to support both production domains.
+
+Registered redirect URLs:
+
+```text
+https://gallery-template-three.vercel.app/admin.html
+
+https://craftmancerstudio.vercel.app/admin.html
+
+https://gallery-template-three.vercel.app/resetPassword.html
+
+https://craftmancerstudio.vercel.app/resetPassword.html
+```
+
+Both domains remain supported during the transition.
+
 ---
 
 # 9. Current Project Status
 
 **Public Website**
 - Published through Vercel.
+- New production address operational.
 - Supabase data retrieval operational.
 - Artwork presentation operational.
 - Exhibition presentation operational.
@@ -432,24 +488,103 @@ No outstanding errors or major improvements have been identified that warrant de
 - Exhibition management operational.
 - Catalog numbering operational.
 - Publishing controls operational.
+- Password recovery redirect verified on the new domain.
 
 **Backend**
 - PostgreSQL database operational.
 - Storage integration operational.
 - Authentication operational.
 - RLS policies established.
+- Authentication redirect allowlist updated for both production domains.
+
+**Source Control**
+- GitHub repository: `RodriguezRamiro/craftmancerStudio`
+- Production branch: `main`
+- GitHub integration connected to Vercel.
 
 **Deployment**
-- GitHub repository established.
-- Vercel deployment operational.
+- Vercel project: `craftmancerstudio`
+- Production deployment operational.
+- New production domain: `https://craftmancerstudio.vercel.app`
+- Previous production domain: `https://gallery-template-three.vercel.app`
+- Both domains have valid configurations.
 
 ---
 
-# 10. Development Phase Conclusion
+# 10. Project Identity & Deployment Reference
+
+The project now uses a consistent identity across its development environment, source control, hosting infrastructure, and public website.
+
+### Naming Convention
+
+| Component | Current Name |
+|---|---|
+| Public artistic identity | Craftmancer Studios |
+| Development project | Craftmancer Studio |
+| Local project folder | `craftmancerStudio` |
+| GitHub repository | `craftmancerStudio` |
+| Vercel project | `craftmancerstudio` |
+
+### Production Address
+
+**Primary public website:**
+
+https://craftmancerstudio.vercel.app
+
+**Previous production address:**
+
+https://gallery-template-three.vercel.app
+
+The previous address remains assigned to the production project and has not been removed or configured to redirect.
+
+It is being retained to preserve continuity and allow a future transition to a permanent redirect if desired.
+
+### Deployment Architecture
+
+```text
+Local Development
+       |
+       v
+craftmancerStudio
+       |
+       v
+GitHub Repository
+RodriguezRamiro/craftmancerStudio
+       |
+       v
+Production Branch
+main
+       |
+       v
+Vercel Project
+craftmancerstudio
+       |
+       v
+Production Deployment
+       |
+       +-- craftmancerstudio.vercel.app
+       |
+       +-- gallery-template-three.vercel.app
+       |
+       v
+Supabase Backend
+       |
+       +-- PostgreSQL
+       +-- Storage
+       +-- Authentication
+```
+
+The existing Vercel project was renamed without creating a replacement project. Its project ID and GitHub integration were preserved.
+
+---
+
+# 11. Development Phase Conclusion
 
 The initial development objective has been achieved.
 
 Craftmancer Studios has progressed from a static artistic presentation into a functioning digital gallery supported by a database-driven exhibition system and a private artist administration interface.
+
+The subsequent project rebranding has aligned the local development environment, GitHub repository, Vercel project, and public production address with the established artistic identity.
 
 The current implementation provides the necessary foundation for ongoing artistic activity without requiring further structural development at this stage.
 
@@ -466,4 +601,4 @@ However, these additions are considered future development rather than unfinishe
 *Craftmancer Studios*
 *Natural Light Atelier*
 
-*Created with intention.*
+*Created with intention.*  
